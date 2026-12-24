@@ -2,7 +2,6 @@
 const API = 'https://netovapomoc.app.n8n.cloud/webhook/noc-dashboard';
 const KLUC = 'riadenie-relacia';
 const PROJEKTY = [['aid', 'AI destinácie'], ['yanify', 'Yanify'], ['horeca', 'AI Horeca'], ['licencie', 'Licencie'], ['investor', 'Stránka pre investorov']];
-const NAZVY = { lic_stav: 'Dopyty od partnerov' };
 const TYPY = { n8n: ['v noci kontroluje', 'ok'], claude: ['v noci tvorí návrhy', 'ok'], nepripravene: ['nepripravené', 'pozor'] };
 const obsah = document.getElementById('obsah');
 const odhlasit = document.getElementById('odhlasit');
@@ -127,7 +126,7 @@ function kresli() {
   const test = el('button', { class: 'slabe', onclick: () => skuska(test) }, 'Vyskúšať teraz');
   const procesy = data.procesy.filter(p => p.projekt === id).map(p => {
     const [text, farba] = TYPY[p.typ] || [p.typ, 'pozor'];
-    return el('li', {}, el('strong', {}, NAZVY[p.kod] || p.nazov), el('span', { class: 'stitok ' + farba }, text), el('p', { class: 'sede' }, p.popis));
+    return el('li', {}, el('strong', {}, p.nazov), el('span', { class: 'stitok ' + farba }, text), el('p', { class: 'sede' }, p.popis));
   });
   obsah.replaceChildren(
     nav,
