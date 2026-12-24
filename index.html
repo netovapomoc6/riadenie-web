@@ -5,17 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b1020">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://netovapomoc.app.n8n.cloud; base-uri 'none'; form-action 'none'">
 <title>Riadenie – nočná prevádzka</title>
-<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="styl.css?v=4">
 </head>
 <body>
-<header>
-  <strong>Nočná prevádzka</strong>
-  <button id="odhlasit" class="slabe" hidden>Odhlásiť</button>
-</header>
-<main id="obsah"><p>Načítavam…</p></main>
-<noscript><p>Stránka potrebuje JavaScript.</p></noscript>
-<script src="app.js"></script>
+<div class="nebo">
+  <header>
+    <a class="znacka" href="#prehlad">
+      <span class="mesiac" aria-hidden="true"></span>
+      <span class="znacka-text"><strong>Nočná prevádzka</strong><span id="podtitul"></span></span>
+    </a>
+    <button id="odhlasit" class="tiche" hidden>Odhlásiť</button>
+  </header>
+  <nav id="nav" aria-label="Projekty" hidden></nav>
+</div>
+<main id="obsah"><p class="nacitavam">Načítavam…</p></main>
+<div id="oznam" role="status" aria-live="polite"></div>
+<noscript><p class="nacitavam">Stránka potrebuje JavaScript.</p></noscript>
+<script src="app.js?v=4"></script>
 </body>
 </html>
