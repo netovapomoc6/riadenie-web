@@ -27,3 +27,5 @@ button:disabled{opacity:.6;cursor:wait}
 .stitok{font-size:.8rem;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
 .ok{color:var(--ok)}.pozor{color:var(--pozor)}.chyba{color:var(--chyba)}
 .hlaska{font-weight:600}
+.text{white-space:pre-wrap;overflow-wrap:anywhere}
+summary{cursor:pointer;color:var(--modra)}

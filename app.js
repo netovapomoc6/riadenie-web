@@ -93,6 +93,12 @@ async function skuska(tlacidlo) {
   await nacitaj();
 }
 
+function sprava(text) {
+  if (text.length <= 300) return el('p', { class: 'sede text' }, text);
+  const prvy = text.split('\n')[0].slice(0, 140);
+  return el('details', {}, el('summary', {}, prvy), el('p', { class: 'text' }, text));
+}
+
 function report(id) {
   const riadky = data.reporty.filter(r => r.projekt === id);
   if (!riadky.length) return [el('p', { class: 'sede' }, 'Zatiaľ žiadny report. Vznikne po prvej noci so zapnutou prevádzkou.')];
@@ -107,7 +113,7 @@ function report(id) {
     el('ul', {}, ...s.slice(0, 20).map(r => el('li', {},
       el('strong', { class: r.stav }, r.stav === 'ok' ? '✓ ' : r.stav === 'chyba' ? '✕ ' : '! '),
       el('strong', {}, r.proces),
-      el('p', { class: 'sede' }, r.sprava))))
+      sprava(r.sprava))))
   ]);
 }
 
