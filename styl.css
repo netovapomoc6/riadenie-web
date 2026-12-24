@@ -1,0 +1,29 @@
+:root{--pozadie:#f4f6f8;--karta:#fff;--text:#17202a;--slabe:#5d6b79;--ciara:#dde3e9;--modra:#2563a8;--ok:#1d7a4a;--pozor:#9a6200;--chyba:#b3261e}
+@media (prefers-color-scheme:dark){:root{--pozadie:#10151b;--karta:#19212a;--text:#e8edf2;--slabe:#9fadbb;--ciara:#2b3642;--modra:#6fa8e0;--ok:#63c795;--pozor:#e0b25a;--chyba:#f08b84}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,"Segoe UI",Roboto,sans-serif;background:var(--pozadie);color:var(--text)}
+header,main{max-width:860px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+nav a{padding:8px 14px;border:1px solid var(--ciara);border-radius:999px;color:var(--text);text-decoration:none;background:var(--karta)}
+nav a[aria-current="page"]{border-color:var(--modra);color:var(--modra);font-weight:600}
+nav a .bod{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--ciara)}
+nav a .bod.zap{background:var(--ok)}
+section{background:var(--karta);border:1px solid var(--ciara);border-radius:12px;padding:16px;margin-bottom:16px}
+h1{font-size:1.4rem;margin:0 0 4px}
+h2{font-size:1.1rem;margin:0 0 12px}
+h3{font-size:1rem;margin:16px 0 6px}
+p{margin:6px 0}
+ul{list-style:none;margin:0;padding:0}
+li{padding:10px 0;border-top:1px solid var(--ciara)}
+li:first-child{border-top:0}
+.sede{color:var(--slabe);font-size:.92rem}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--modra);background:var(--modra);color:#fff;padding:10px 18px}
+button.slabe{background:transparent;color:var(--modra)}
+button.zapnute{background:var(--ok);border-color:var(--ok)}
+button.vypnute{background:var(--slabe);border-color:var(--slabe)}
+button:disabled{opacity:.6;cursor:wait}
+.rad{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.stitok{font-size:.8rem;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.ok{color:var(--ok)}.pozor{color:var(--pozor)}.chyba{color:var(--chyba)}
+.hlaska{font-weight:600}
