@@ -145,3 +145,32 @@ details p{margin-top:8px;padding:12px 14px;border-radius:12px;background:var(--k
   .akcie button{flex:1 1 auto}
 }
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* financie */
+.karta-cisla{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.karta-cisla dt{font-size:.8rem;color:var(--slabe)}
+.karta-cisla dd{margin:0;font-size:1.15rem;font-weight:700}
+.volby{display:flex;flex-wrap:wrap;gap:12px}
+.volba{display:grid;gap:4px;font-size:.85rem;color:var(--slabe)}
+select{font:inherit;padding:9px 12px;border-radius:12px;border:1px solid var(--ciara);background:var(--karta2);color:var(--text)}
+.upozornenie{padding:10px 14px;border-radius:12px;background:var(--pozor-bg);color:var(--pozor);font-size:.93rem}
+.fin-dlazdice{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.fin-dlazdice .dlazdica{display:grid;gap:4px;align-content:start;box-shadow:none}
+.fin-dlazdice b{font-size:1.35rem}
+.zmena{font-size:.85rem;font-weight:600}
+.zmena.dobre{color:var(--ok)}
+.zmena.zle{color:var(--chyba)}
+.graf{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.graf-mesiac{display:grid;gap:6px;align-content:start}
+.graf-riadok{display:grid;grid-template-columns:90px 1fr 84px;gap:8px;align-items:center;font-size:.8rem;color:var(--slabe)}
+.graf-riadok span:last-child{text-align:right;color:var(--text)}
+.drazka{display:block;height:10px;border-radius:999px;background:var(--karta2);overflow:hidden}
+.pas{display:block;height:100%;border-radius:999px}
+.f-trzby{background:var(--odkaz)}
+.f-vydavky{background:var(--zlata)}
+.f-zisk{background:var(--ok)}
+.tab-obal{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:7px 10px;border-bottom:1px solid var(--ciara);text-align:right;white-space:nowrap}
+th:first-child{text-align:left;position:sticky;left:0;background:var(--karta)}
+tbody th{font-weight:500}
